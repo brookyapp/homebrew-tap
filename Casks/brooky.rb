@@ -2,7 +2,7 @@ cask "brooky" do
   version "0.1.0"
   sha256 "0a7321cafac876867a7b902906a3468b65147642a67d6930f5aece6dcf036291"
 
-  url "https://github.com/brookyapp/homebrew-tap/releases/download/v#{version}/Brooky-#{version}.dmg"
+  url "https://github.com/brookyapp/brooky/releases/download/v#{version}/Brooky-#{version}.dmg"
   name "Brooky"
   desc "Mixer for calls: microphone, audio interfaces and apps into one input"
   homepage "https://brookyapp.github.io/"
