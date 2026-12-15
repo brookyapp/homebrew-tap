@@ -1,6 +1,6 @@
 cask "brooky" do
-  version "0.1.0"
-  sha256 "0a7321cafac876867a7b902906a3468b65147642a67d6930f5aece6dcf036291"
+  version "0.1.1"
+  sha256 "0b102331b051874e1bd8ce41d2196c545b60ab62f42b915e41efd55542ea312b"
 
   url "https://github.com/brookyapp/brooky/releases/download/v#{version}/Brooky-#{version}.dmg"
   name "Brooky"
